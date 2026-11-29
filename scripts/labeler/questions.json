@@ -1,0 +1,24 @@
+{
+ "intent": {
+  "type": "choice",
+  "instructions": "What does the sender of this email intend? Decide what the sender wants the reader to do and whether doing it would hurt the reader. Check the options in this order and pick the first that fits: malware_delivery, credential_phishing, impersonation, extortion, advance_fee_fraud, transactional, marketing, bulk_unsolicited, cold_outreach, personal_or_work. Judge the sender's intent only, not whether the reader would want the email.",
+  "criteria": {
+   "malware_delivery": "The payload is a file. The reader is pushed to open, enable or run an attachment, or download a file from a link (invoice.pdf.exe, zipped or password-protected archives, macro documents asking to enable content). Not a link to a fake login page.",
+   "credential_phishing": "Pretends to be a real service so the reader enters a password, one-time code or card details (verify your account, mailbox full, fake bank, PayPal, Microsoft, delivery or tax notices, fake document-share pages). Not a real password reset the reader asked for.",
+   "impersonation": "Pretends to be a specific person or business the reader deals with (their boss, a colleague, a supplier, HR) to get money, gift cards, data or a change of bank details. Often no link or attachment, urgency plus secrecy.",
+   "extortion": "Threatens harm unless the reader pays: sextortion, claims of a hacked account or recorded webcam, threats to publish data, DDoS or ransom demands, often with a crypto wallet and a deadline.",
+   "advance_fee_fraud": "Promises a large sum in exchange for a small fee, bank details or help moving money: 419 letters, inheritance or next-of-kin claims, lottery wins, stranded officials or soldiers, trapped funds, fake grants or loans needing a fee, romance scams asking for money.",
+   "transactional": "Automatic mail caused by something the reader did or owns: receipts, invoices for real purchases, shipping updates, one-time codes, password resets, sign-in alerts, booking confirmations, account statements.",
+   "marketing": "A real, named, identifiable organisation writing openly to its list: newsletters, promotions, product launches, event announcements, platform digests, sent from its own domain, usually with an unsubscribe link.",
+   "bulk_unsolicited": "The same promotional message sent to many people who never asked for it, from an anonymous, disguised or throwaway sender: pills, replica goods, SEO or web-design blasts, make money from home, stock pumps, adult or dating ads, scraped-list sales blasts. Annoying but not trying to steal credentials or money through fraud.",
+   "cold_outreach": "A stranger writing to this one reader with a real offer or request: a sales intro, a job or freelance pitch, a partnership ask, an interview or quote request, a researcher asking for data. A real identifiable sender, and the message is about this reader specifically. Mail-merge text that would read the same to anyone is bulk_unsolicited.",
+   "personal_or_work": "Correspondence between people who know each other, or one-to-one mail in an existing relationship: colleagues, friends, family, clients, replies in an ongoing thread, group threads among people who know each other.",
+   "unclear": "None of the options fits, or the email is too broken or too short to tell."
+  }
+ },
+ "bulk": {
+  "type": "noul",
+  "instructions": "Was this same message sent to many recipients at once (a mailing list, newsletter, campaign or blast), rather than written for or sent to this one reader? Automated one-to-one mail such as a receipt counts as not bulk.",
+  "criteria": {"true": "Sent to many people at once.", "false": "Written for or sent to this one reader."}
+ }
+}

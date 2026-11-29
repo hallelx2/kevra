@@ -1,0 +1,18 @@
+{
+ "id": "oludelehalleluyah/sdm-encoder-baseline",
+ "title": "sdm-encoder-baseline",
+ "code_file": "train_encoder.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": "true",
+ "enable_gpu": "true",
+ "enable_tpu": "false",
+ "enable_internet": "true",
+ "machine_shape": "NvidiaTeslaT4",
+ "dataset_sources": [
+  "oludelehalleluyah/sdm-encoder"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}

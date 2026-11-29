@@ -1,0 +1,9 @@
+profile: python-research
+installed:
+  workflows: [tests]
+  reviewers: []
+  linters: []
+verified: 2026-11-29
+notes: |
+  Research code, private repository. CI runs the synthetic-mail test suite on every push and PR.
+  No reviewer agents or linters yet; the repo holds no mail, keys or weights by design (README, "What is not here").

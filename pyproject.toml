@@ -1,0 +1,16 @@
+[project]
+name = "kevra"
+version = "0.1.0"
+description = "Kevra: a small decision model that judges sender intent and recipient interest separately to route email"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = [
+  "pyarrow", "pandas", "duckdb", "datasketch", "selectolax", "tldextract", "rapidfuzz",
+  "puremagic", "maxminddb", "fasttext-predict", "charset-normalizer", "idna",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
